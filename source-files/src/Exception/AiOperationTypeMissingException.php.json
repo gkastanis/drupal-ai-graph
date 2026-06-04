@@ -1,0 +1,1 @@
+{"path":"src/Exception/AiOperationTypeMissingException.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * This happens when the operation type is missing on the provider.\n */\nclass AiOperationTypeMissingException extends \\Exception implements AiExceptionInterface {\n}\n","sizeBytes":208,"lineCount":10}

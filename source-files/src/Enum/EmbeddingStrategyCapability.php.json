@@ -1,0 +1,1 @@
+{"path":"src/Enum/EmbeddingStrategyCapability.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Enum;\n\n/**\n * Enum of Embedding Strategy capabilities when not shared across all.\n */\nenum EmbeddingStrategyCapability: string {\n  case MultipleMainContent = 'Supports multiple \"Main Content\" fields for indexing';\n}\n","sizeBytes":243,"lineCount":11}

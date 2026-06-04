@@ -1,0 +1,1 @@
+{"path":"src/Exception/AiAccessDeniedException.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * Error for when the client or a model denies access, even when setup.\n */\nclass AiAccessDeniedException extends \\Exception implements AiExceptionInterface {\n}\n","sizeBytes":204,"lineCount":10}

@@ -1,0 +1,1 @@
+{"path":"src/OperationType/OperationTypeInterface.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\OperationType;\n\n/**\n * Base operation type interface for discovery.\n */\ninterface OperationTypeInterface {}\n","sizeBytes":135,"lineCount":9}

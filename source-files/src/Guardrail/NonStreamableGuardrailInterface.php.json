@@ -1,0 +1,1 @@
+{"path":"src/Guardrail/NonStreamableGuardrailInterface.php","language":"php","content":"<?php\n\ndeclare(strict_types=1);\n\nnamespace Drupal\\ai\\Guardrail;\n\n/**\n * Interface for guardrails that can not be used in a streaming context.\n */\ninterface NonStreamableGuardrailInterface {\n\n}\n","sizeBytes":193,"lineCount":13}

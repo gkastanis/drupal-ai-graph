@@ -1,0 +1,1 @@
+{"path":"modules/ai_ckeditor/css/ai_ckeditor.css","language":"css","content":".ckeditor5-toolbar-button-aickeditor {\n  background-image: url(../icons/sparkles.svg?v=2);\n}\n\n.ckeditor5-toolbar-button-ai_balloon_menu {\n  background-image: url(../icons/ai_balloon_menu.svg?v=2);\n}\n","sizeBytes":199,"lineCount":8}

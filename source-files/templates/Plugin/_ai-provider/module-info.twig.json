@@ -1,0 +1,1 @@
+{"path":"templates/Plugin/_ai-provider/module-info.twig","language":"twig","content":"name: '{{ name }}'\ntype: module\ndescription: '{{ plugin_label }} provider for AI module.'\npackage: AI Providers\ncore_version_requirement: ^10 || ^11\ndependencies:\n  - ai:ai\n  - key:key\n","sizeBytes":185,"lineCount":9}

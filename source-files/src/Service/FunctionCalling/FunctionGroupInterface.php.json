@@ -1,0 +1,1 @@
+{"path":"src/Service/FunctionCalling/FunctionGroupInterface.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Service\\FunctionCalling;\n\n/**\n * Defines an interface for AI function calling group.\n */\ninterface FunctionGroupInterface {\n\n}\n","sizeBytes":154,"lineCount":11}

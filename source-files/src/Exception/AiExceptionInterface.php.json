@@ -1,0 +1,1 @@
+{"path":"src/Exception/AiExceptionInterface.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * Marker interface for all AI exceptions in this framework.\n *\n * Catch this to handle AI-specific exceptions.\n */\ninterface AiExceptionInterface extends \\Throwable {}\n","sizeBytes":212,"lineCount":11}

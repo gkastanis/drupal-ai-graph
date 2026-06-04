@@ -1,0 +1,1 @@
+{"path":"src/OperationType/GenericType/AudioFile.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\OperationType\\GenericType;\n\n/**\n * The Audio file.\n */\nclass AudioFile extends AbstractFileBase {\n\n}\n","sizeBytes":128,"lineCount":11}

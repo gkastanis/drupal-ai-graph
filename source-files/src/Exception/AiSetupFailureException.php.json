@@ -1,0 +1,1 @@
+{"path":"src/Exception/AiSetupFailureException.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * Error for when the known setup is not working.\n */\nclass AiSetupFailureException extends \\Exception implements AiExceptionInterface {\n\n}\n","sizeBytes":183,"lineCount":11}

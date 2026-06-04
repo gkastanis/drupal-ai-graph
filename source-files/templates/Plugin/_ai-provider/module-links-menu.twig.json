@@ -1,0 +1,1 @@
+{"path":"templates/Plugin/_ai-provider/module-links-menu.twig","language":"twig","content":"{{ machine_name }}.config:\n  title: '{{ plugin_label }}'\n  description: 'Configure {{ plugin_label }} AI provider.'\n  route_name: {{ machine_name }}.config\n  parent: ai.admin_providers\n","sizeBytes":185,"lineCount":6}

@@ -1,0 +1,1 @@
+{"path":"src/OperationType/GenericType/GenericFile.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\OperationType\\GenericType;\n\n/**\n * The Generic file.\n */\nclass GenericFile extends AbstractFileBase {\n}\n","sizeBytes":131,"lineCount":10}

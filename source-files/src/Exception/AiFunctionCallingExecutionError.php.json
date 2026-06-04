@@ -1,0 +1,1 @@
+{"path":"src/Exception/AiFunctionCallingExecutionError.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * This happens when something goes wrong while executing.\n */\nclass AiFunctionCallingExecutionError extends \\Exception implements AiExceptionInterface {\n}\n","sizeBytes":199,"lineCount":10}

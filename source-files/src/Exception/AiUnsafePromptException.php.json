@@ -1,0 +1,1 @@
+{"path":"src/Exception/AiUnsafePromptException.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * Error for when some moderation kicks in.\n */\nclass AiUnsafePromptException extends \\Exception implements AiExceptionInterface {\n}\n","sizeBytes":176,"lineCount":10}

@@ -1,0 +1,1 @@
+{"path":"src/OperationType/GenericType/VideoFile.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\OperationType\\GenericType;\n\n/**\n * The Video file.\n */\nclass VideoFile extends AbstractFileBase {\n\n}\n","sizeBytes":128,"lineCount":11}

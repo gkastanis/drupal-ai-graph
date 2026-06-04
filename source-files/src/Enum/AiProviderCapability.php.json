@@ -1,0 +1,1 @@
+{"path":"src/Enum/AiProviderCapability.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Enum;\n\n/**\n * Enum of AI provider capabilities, which aren't shared across all of these.\n */\nenum AiProviderCapability: string {\n  case StreamChatOutput = 'stream_chat_output';\n  case ChatFiberSupport = 'chat_fiber_support';\n}\n","sizeBytes":254,"lineCount":12}

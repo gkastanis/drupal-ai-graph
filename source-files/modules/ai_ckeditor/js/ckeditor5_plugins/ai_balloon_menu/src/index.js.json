@@ -1,0 +1,1 @@
+{"path":"modules/ai_ckeditor/js/ckeditor5_plugins/ai_balloon_menu/src/index.js","language":"javascript","content":"import AiBalloonMenu from './ai_balloon_menu';\n\nexport default {\n  AiBalloonMenu,\n};\n","sizeBytes":85,"lineCount":6}

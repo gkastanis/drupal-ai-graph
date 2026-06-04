@@ -1,0 +1,1 @@
+{"path":"modules/field_widget_actions/css/gin-modal-compatibility-fix.css","language":"css","content":".field-widget-action-wrapper-form .layout-region-node-secondary {\n  display: none;\n}\n","sizeBytes":85,"lineCount":4}

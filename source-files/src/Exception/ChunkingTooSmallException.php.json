@@ -1,0 +1,1 @@
+{"path":"src/Exception/ChunkingTooSmallException.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * Error for when the expected chunk is smaller than constraints.\n */\nclass ChunkingTooSmallException extends \\Exception implements AiExceptionInterface {\n}\n","sizeBytes":200,"lineCount":10}

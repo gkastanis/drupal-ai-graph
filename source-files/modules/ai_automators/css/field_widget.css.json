@@ -1,0 +1,1 @@
+{"path":"modules/ai_automators/css/field_widget.css","language":"css","content":"input.btn-small.button-automator-ai {\n  background-image: url(\"../../../icons/ai_spark.svg\");\n  background-repeat: no-repeat;\n  background-position: 8px;\n  background-size: 16px;\n  padding-left: 32px;\n}\n","sizeBytes":203,"lineCount":8}

@@ -1,0 +1,1 @@
+{"path":"src/Exception/AiMissingFeatureException.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * This happens when a provider is missing part of the features.\n */\nclass AiMissingFeatureException extends \\Exception implements AiExceptionInterface {\n}\n","sizeBytes":199,"lineCount":10}

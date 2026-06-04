@@ -1,0 +1,1 @@
+{"path":"src/Enum/VdbCapability.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Enum;\n\n/**\n * Enum of Vector DB capabilities, which aren't shared across all of these.\n */\nenum VdbCapability: string {\n  case GroupBy = 'Grouping matches to avoid duplicities';\n}\n","sizeBytes":207,"lineCount":11}

@@ -1,0 +1,1 @@
+{"path":"modules/ai_ckeditor/js/ckeditor5_plugins/aickeditor/src/index.js","language":"javascript","content":"import AiCKEditor from './aickeditor';\n\nexport default {\n  AiCKEditor,\n};\n","sizeBytes":74,"lineCount":6}

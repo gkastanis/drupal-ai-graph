@@ -1,0 +1,1 @@
+{"path":"src/Exception/AiBadRequestException.php","language":"php","content":"<?php\n\nnamespace Drupal\\ai\\Exception;\n\n/**\n * Error for when the client.\n */\nclass AiBadRequestException extends \\Exception implements AiExceptionInterface {\n}\n","sizeBytes":160,"lineCount":10}

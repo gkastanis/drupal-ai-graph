@@ -1,0 +1,1 @@
+{"path":"src/Entity/AiGuardrailModeEnum.php","language":"php","content":"<?php\n\ndeclare(strict_types=1);\n\nnamespace Drupal\\ai\\Entity;\n\n/**\n * Enum for AI Guardrail Modes.\n */\nenum AiGuardrailModeEnum: string {\n\n  case PreGenerate = 'pre';\n  case PostGenerate = 'post';\n  case DuringGenerate = 'during';\n\n}\n","sizeBytes":233,"lineCount":17}

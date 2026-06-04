@@ -1,0 +1,1 @@
+{"path":"docs/ddev-examples/apache-streaming.conf","language":"text","content":"<IfModule proxy_fcgi_module>\n    <Proxy \"fcgi://localhost/\" enablereuse=on flushpackets=on max=10>\n    </Proxy>\n</IfModule>\n","sizeBytes":124,"lineCount":5}
