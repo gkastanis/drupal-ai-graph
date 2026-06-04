@@ -13,8 +13,9 @@ plugin that analyses a codebase and renders it as a navigable knowledge graph.
 
 ## What you can do
 
-- **Explore the graph** — 2,548 nodes and 2,209 edges across files, classes, functions, services,
-  config and docs, with their `implements` / `inherits` / `depends_on` / `configures` relationships.
+- **Explore the graph** — 2,548 nodes and 3,885 edges across files, classes, functions, services,
+  config and docs, with their `imports` / `implements` / `inherits` / `depends_on` / `configures`
+  relationships.
 - **Browse by architectural layer** — 12 layers, e.g. *Provider & Operation Abstraction*,
   *Function Calling & Tools*, *AI Automators*, *Assistant API & Chatbot*, *AI Search / VDB*,
   *Editor & UI Integrations*.
@@ -28,7 +29,7 @@ plugin that analyses a codebase and renders it as a navigable knowledge graph.
 | | |
 |---|---|
 | Files analysed | **1,360** (core + 14 submodules + tests + docs) |
-| Graph | **2,548 nodes**, **2,209 edges** |
+| Graph | **2,548 nodes**, **3,885 edges** (incl. **1,693** resolved `imports`) |
 | Layers | **12** |
 | Guided tour | **14 steps** |
 | Languages | PHP · YAML · JavaScript · Twig · CSS · Markdown |
@@ -48,13 +49,25 @@ Full reproduction steps — for **your own** module or repo — are in
 
 ```
 index.html, assets/        Static dashboard (Vite demo build, base /drupal-ai-graph/)
-knowledge-graph.json       The graph (2.0 MB)
+knowledge-graph.json       The graph (2.4 MB)
 meta.json                  Analysis metadata
 source-files/**            Per-file source JSON for inline code preview (970 files)
 .nojekyll                  Serve files as-is on GitHub Pages
 ```
 
 This is a static site — no server required. GitHub Pages serves it directly from `main`.
+
+## Known limitations
+
+- **Dependency edges are intra-module.** `use` statements are resolved deterministically via the
+  Drupal autoloading convention (`Drupal\<machine_name>\Foo` → `<module>/src/Foo.php`, keyed off
+  `*.info.yml`), so file→file `imports` now connect classes *within* the `ai` module and its
+  submodules. Imports of Drupal **core** and other **contrib** modules are intentionally not edges —
+  those files were outside the analysed scope, so there are no target nodes to point at.
+- **`calls` edges are sparse.** A faithful PHP call graph needs dependency-injection container
+  resolution (services are wired by config, not by direct `new`), which static analysis here doesn't
+  attempt. Use `imports` / `depends_on` / `implements` / `inherits` for structure.
+- **Point-in-time snapshot.** See the note at the end of this file.
 
 ## Provenance & licence
 
